@@ -1,0 +1,244 @@
+{
+  "q001.webp": {
+    "bytes": 50432,
+    "sha256": "5bff260e368704d9509df7dce582eaeae41b7148f5888b6245c34392b6ab081a",
+    "width": 1264,
+    "height": 312,
+    "format": "WEBP"
+  },
+  "q002.webp": {
+    "bytes": 42710,
+    "sha256": "9fbfb8efa7aefed871618b3d53dafc751b25f4409bf09aaf3d565ce34564f009",
+    "width": 1264,
+    "height": 482,
+    "format": "WEBP"
+  },
+  "q003.webp": {
+    "bytes": 50234,
+    "sha256": "1e2e4b2cd8a8d000b840eb46b53b8adb59129ea693a9c771f9a9afcfd98dd3d0",
+    "width": 1264,
+    "height": 270,
+    "format": "WEBP"
+  },
+  "q004.webp": {
+    "bytes": 36408,
+    "sha256": "e540463ee3ae1a6a9b5ab50e7ae858106453feeb035e812a530a640c05836e65",
+    "width": 1264,
+    "height": 329,
+    "format": "WEBP"
+  },
+  "q007.webp": {
+    "bytes": 120074,
+    "sha256": "d60008d7433982e4f262bfbfae9f9f9f5e4f91cbf423f8760d9f150caddfc242",
+    "width": 1264,
+    "height": 527,
+    "format": "WEBP"
+  },
+  "q008.webp": {
+    "bytes": 49486,
+    "sha256": "ca074daf564b858b49a33c89a7fc44a7aa523713d7eb7abd5594ca2a54ceae23",
+    "width": 1264,
+    "height": 364,
+    "format": "WEBP"
+  },
+  "q011.webp": {
+    "bytes": 44364,
+    "sha256": "5e8af9d3d51db0b9b2c75ae35a5e0c70e81f1f80f2a56ed07286e778b477696a",
+    "width": 1264,
+    "height": 270,
+    "format": "WEBP"
+  },
+  "q012.webp": {
+    "bytes": 52318,
+    "sha256": "dab1afedfdf54dac91ec1112482de63f6a0a4e8db5c8b2eb4c9920142d36977d",
+    "width": 1264,
+    "height": 407,
+    "format": "WEBP"
+  },
+  "q014.webp": {
+    "bytes": 33742,
+    "sha256": "828ba73b224feb501db411748b7a02a0eb9346a38e8b96afba09d724a7251620",
+    "width": 1264,
+    "height": 303,
+    "format": "WEBP"
+  },
+  "q017.webp": {
+    "bytes": 33874,
+    "sha256": "7ff5c5f1d4acb3182d5fef8e36c1d45a1ef6dfd52aa27b1954d7f38f5fbe9f9d",
+    "width": 1264,
+    "height": 300,
+    "format": "WEBP",
+    "processing": "Removed bottom sliver of Q18 graph axis"
+  },
+  "q018.webp": {
+    "bytes": 85604,
+    "sha256": "1ef08e60aa6768866a0f47e1d71628bfd0deffae327bb618ae5ebd2553dbb1eb",
+    "width": 1264,
+    "height": 543,
+    "format": "WEBP",
+    "processing": "Restored complete f(gw) vertical-axis label and arrow from official page; removed page footer and overlap artifact"
+  },
+  "q019.webp": {
+    "bytes": 82170,
+    "sha256": "8f1282f46cb11a1aea17136a0e6eedd23a9c006502fbc192ee9456687182fe60",
+    "width": 1264,
+    "height": 530,
+    "format": "WEBP"
+  },
+  "q020.webp": {
+    "bytes": 69088,
+    "sha256": "997927cffa7d67f06eab0c851b35f89776c0b4700b1de2b2aa64df9973296312",
+    "width": 1264,
+    "height": 457,
+    "format": "WEBP"
+  },
+  "q021.webp": {
+    "bytes": 118100,
+    "sha256": "f3ec454bcf64f8c5dbda7dd9af2418683d7d7970cebe42b85ca4bc81342cb067",
+    "width": 1264,
+    "height": 867,
+    "format": "WEBP"
+  },
+  "q022.webp": {
+    "bytes": 53726,
+    "sha256": "bba7cdf15a64c8a0fc3a933a1cee78e90f0625153851c4ce226c91e6b689a191",
+    "width": 1264,
+    "height": 330,
+    "format": "WEBP"
+  },
+  "q024.webp": {
+    "bytes": 58322,
+    "sha256": "4c22b2a110ad6a006a1be42ca071fd63609ab80f9a03c193bbd3a3c9ab178ac2",
+    "width": 1264,
+    "height": 399,
+    "format": "WEBP"
+  },
+  "q026.webp": {
+    "bytes": 56690,
+    "sha256": "e0af2673b70af61b8f871dc163147c4ff479178e02a91c68cf60708893d6b5a9",
+    "width": 1264,
+    "height": 372,
+    "format": "WEBP"
+  },
+  "q027.webp": {
+    "bytes": 63074,
+    "sha256": "7df06c6a3dbadbe14f22781549a36961d92740a04067c9ad45500d55c68407c4",
+    "width": 1264,
+    "height": 542,
+    "format": "WEBP"
+  },
+  "q028.webp": {
+    "bytes": 87782,
+    "sha256": "2b1cd0ab2099690777ce94443c971a359687b6335839330efd1f21d9c5568424",
+    "width": 1264,
+    "height": 940,
+    "format": "WEBP"
+  },
+  "q029.webp": {
+    "bytes": 51084,
+    "sha256": "3b1195d2663aa3112bf59add63e573ef7634732aa2e4f94963517dddd2886807",
+    "width": 1264,
+    "height": 457,
+    "format": "WEBP"
+  },
+  "q030.webp": {
+    "bytes": 67734,
+    "sha256": "048d16aa4d19f98a73b4d45218e87fb65a0a22bee9b8646820c64c2eca6c5e98",
+    "width": 1264,
+    "height": 584,
+    "format": "WEBP"
+  },
+  "q032.webp": {
+    "bytes": 66228,
+    "sha256": "703d60bca85f40cfd636d4b3abc6ec4d1038f38d8ab9dcbca1013230dfa0faab",
+    "width": 1264,
+    "height": 470,
+    "format": "WEBP",
+    "processing": "Removed bottom-right Q33 drilling-rig contamination while retaining all Q32 choice tables"
+  },
+  "q034.webp": {
+    "bytes": 38744,
+    "sha256": "c63a06bcd303e8a2b93319631c2d2cbfb64a8c233ca94b3ea014ba362c5aab44",
+    "width": 1264,
+    "height": 367,
+    "format": "WEBP"
+  },
+  "q035.webp": {
+    "bytes": 60496,
+    "sha256": "0990925f46b47cf30dd3b0496488b7e83d1192246f6ff701eed7e78877e716e5",
+    "width": 1264,
+    "height": 426,
+    "format": "WEBP"
+  },
+  "q036.webp": {
+    "bytes": 49860,
+    "sha256": "6941626eba77b265de74e02b330a18560d023a712ccffa5c92dc9aeb67df8d67",
+    "width": 1264,
+    "height": 322,
+    "format": "WEBP"
+  },
+  "q038.webp": {
+    "bytes": 98758,
+    "sha256": "bdd476cf0537d10d23b16fb96e2a3194c3cfaab4825b363b6fafb4ad36fc1d6b",
+    "width": 1264,
+    "height": 527,
+    "format": "WEBP"
+  },
+  "q039.webp": {
+    "bytes": 45662,
+    "sha256": "190170439bd4046a2ddb04235300bbd36e13716436201258d46c1ec176470cd0",
+    "width": 1264,
+    "height": 429,
+    "format": "WEBP"
+  },
+  "q040.webp": {
+    "bytes": 100476,
+    "sha256": "a9c81307647b984694679b534c17ca2ea7b9494c3c2b1fffaebdf475c6004fa9",
+    "width": 1264,
+    "height": 622,
+    "format": "WEBP"
+  },
+  "q043.webp": {
+    "bytes": 41858,
+    "sha256": "ad2622223efa987c44b7cbc64277fac915f1185df3602c2136da7fab04ee6143",
+    "width": 1264,
+    "height": 284,
+    "format": "WEBP"
+  },
+  "q044.webp": {
+    "bytes": 32576,
+    "sha256": "b228b63f374d094bb90c8ece61b4353c485270eb2ee0f411c9fec214002bc9f8",
+    "width": 1264,
+    "height": 266,
+    "format": "WEBP"
+  },
+  "q045.webp": {
+    "bytes": 40848,
+    "sha256": "f6621ed3696ca42338b30ee7265f07c83eb532c5a0f3341261d5c39100f899c2",
+    "width": 1264,
+    "height": 274,
+    "format": "WEBP"
+  },
+  "q046.webp": {
+    "bytes": 14442,
+    "sha256": "92427a62b46c8ee2da204ccc34f92b846c3e186d409b7dea603c26c51a3734ba",
+    "width": 1264,
+    "height": 150,
+    "format": "WEBP",
+    "processing": "Removed unrelated Q47-48 shared passage and figures"
+  },
+  "context-p13-top.webp": {
+    "bytes": 198262,
+    "sha256": "a42cf9ddc0b7018ce6949cc86e9f6f8d354cb2bee7d467f64b74bf5f029dce67",
+    "width": 1264,
+    "height": 1295,
+    "format": "WEBP"
+  },
+  "context-p14-top.webp": {
+    "bytes": 91936,
+    "sha256": "7f61d60beced42e95d4994f28ad1b3cebdc5af886afa21e9dd2bc54b9121b522",
+    "width": 1264,
+    "height": 760,
+    "format": "WEBP"
+  }
+}

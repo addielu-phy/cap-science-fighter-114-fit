@@ -1,0 +1,189 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#061019">
+  <meta name="description" content="114年國中教育會考國一生物與國二理化32題完整題圖格鬥自學網站；預設顯示整張題圖，點圖可放大。">
+  <meta name="robots" content="noindex,nofollow,noarchive">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; img-src 'self' data:; style-src 'self'; script-src 'self'; connect-src 'none'; media-src 'none'; object-src 'none'; base-uri 'none'; form-action 'none'">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='12' fill='%23061019'/%3E%3Ctext x='32' y='45' text-anchor='middle' font-size='42'%3E⚛️%3C/text%3E%3C/svg%3E">
+  <title>科學格鬥完整題圖版｜114會考生物＋理化</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">跳到主要內容</a>
+
+  <header class="topbar" aria-label="遊戲工具列">
+    <button class="brand-button" id="homeButton" type="button" aria-label="回到模式與角色選擇">
+      <span class="brand-mark" aria-hidden="true">⚛️</span><span>SCIENCE FIGHTER 114 FIT</span>
+    </button>
+    <div class="toolbar" role="toolbar" aria-label="顯示與音效設定">
+      <button id="soundButton" type="button" aria-pressed="true" title="切換音效" aria-label="切換音效">🔊</button>
+      <button id="motionButton" type="button" aria-pressed="false" title="切換減少動態" aria-label="切換減少動態">〰️</button>
+      <button id="contrastButton" type="button" aria-pressed="false" title="切換高對比" aria-label="切換高對比">◐</button>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="splash screen" id="splashScreen" aria-labelledby="splashTitle">
+      <div class="speed-lines" aria-hidden="true"></div>
+      <div class="fighter fighter-left" aria-hidden="true">
+        <div class="fighter-aura"></div><div class="fighter-icon">🧬</div>
+        <span>BIOLOGY</span><small>國一生物</small>
+      </div>
+      <div class="fighter fighter-right" aria-hidden="true">
+        <div class="fighter-aura"></div><div class="fighter-icon">⚗️</div>
+        <span>PHYSICS × CHEM</span><small>國二理化</small>
+      </div>
+      <div class="splash-copy">
+        <p class="eyebrow">114 CAP SCIENCE ARCADE · FULL IMAGE</p>
+        <h1 id="splashTitle"><span>SCIENCE</span> <strong>FIGHTER</strong></h1>
+        <p class="zh-title">科學格鬥 · 完整題圖版</p>
+        <p class="tagline">每題預設完整顯示；字太小時點圖開啟原尺寸放大檢視。</p>
+        <button class="press-start" id="pressStart" type="button">
+          <b>PRESS START</b><span>開始114年會考科學挑戰</span>
+        </button>
+        <p class="source-mini">國一生物16題＋國二理化16題 · 完整題圖 · 點圖放大</p>
+      </div>
+      <div class="ticker" aria-hidden="true">生物　◆　物理　◆　化學　◆　32題官方題面　◆　詳解　◆　錯題重練</div>
+    </section>
+
+    <section class="setup screen" id="setupScreen" hidden aria-labelledby="setupTitle">
+      <div class="section-heading">
+        <p class="eyebrow">PLAYER & MODE SELECT</p>
+        <h1 id="setupTitle">組成你的科學戰隊</h1>
+        <p>先選鬥士，再選科目與題數。32題完整保留；快打每場隨機12題，全題挑戰則練完所選題庫。</p>
+      </div>
+
+      <div class="fighter-grid" id="fighterGrid" role="radiogroup" aria-label="選擇角色"></div>
+
+      <div class="mode-selectors">
+        <section class="selector-block" aria-labelledby="subjectTitle">
+          <div class="selector-heading"><span class="step">02</span><h2 id="subjectTitle">選擇科目</h2></div>
+          <div class="mode-grid" id="subjectModeGrid" role="radiogroup" aria-label="選擇科目模式">
+            <button class="mode-option" id="subjectMixed" type="button" role="radio" aria-checked="true" data-subject="all"><strong>混合32題</strong><small>生物＋理化</small></button>
+            <button class="mode-option" id="subjectBiology" type="button" role="radio" aria-checked="false" data-subject="biology"><strong>國一生物16題</strong><small>第一、二冊</small></button>
+            <button class="mode-option" id="subjectPhysics" type="button" role="radio" aria-checked="false" data-subject="physics"><strong>國二理化16題</strong><small>第三、四冊</small></button>
+          </div>
+        </section>
+
+        <section class="selector-block" aria-labelledby="lengthTitle">
+          <div class="selector-heading"><span class="step">03</span><h2 id="lengthTitle">選擇題數</h2></div>
+          <div class="mode-grid length-grid" id="lengthModeGrid" role="radiogroup" aria-label="選擇題數模式">
+            <button class="mode-option" id="lengthQuick" type="button" role="radio" aria-checked="true" data-length="quick"><strong>12題快打</strong><small>適合每天一局</small></button>
+            <button class="mode-option" id="lengthFull" type="button" role="radio" aria-checked="false" data-length="full"><strong>全題挑戰</strong><small>練完所選題庫</small></button>
+          </div>
+        </section>
+      </div>
+
+      <section class="mode-panel" aria-labelledby="modeTitle">
+        <div>
+          <span class="step">04</span>
+          <h2 id="modeTitle">會考科學生存戰</h2>
+          <p id="modeSummary">混合題庫｜12題快打｜每題40秒｜答完顯示詳解與常見誤區</p>
+        </div>
+        <div class="setup-actions">
+          <button class="secondary-button" id="retryWrongButton" type="button">重練歷史錯題 <span id="wrongCount">0</span></button>
+          <button class="primary-button" id="startBattleButton" type="button">開始對戰 <span aria-hidden="true">▶</span></button>
+        </div>
+      </section>
+      <p class="legal-note">題面節錄自<a href="https://cap.rcpet.edu.tw/exam/114/114exam.html" target="_blank" rel="noopener noreferrer">114年國中教育會考自然科公開試題</a>；生物採第一、二冊16題，理化採第三、四冊16題。本站為非官方教學試作，成績與錯題只保存在本機瀏覽器。</p>
+    </section>
+
+    <section class="battle screen" id="battleScreen" hidden aria-labelledby="battleTitle">
+      <h1 class="sr-only" id="battleTitle">114年會考科學格鬥對戰</h1>
+      <div class="hud">
+        <article class="combatant player-card">
+          <div class="portrait" id="playerPortrait" aria-hidden="true">🧬</div>
+          <div class="combatant-info">
+            <div class="name-row"><strong id="playerName">孟德爾</strong><span id="streakLabel">COMBO 0</span></div>
+            <div class="bar hp-bar" aria-label="玩家生命值"><span id="playerHpBar"></span></div>
+            <div class="bar-caption"><span>HP</span><output id="playerHpText">100 / 100</output></div>
+          </div>
+        </article>
+        <div class="round-badge"><span>ROUND</span><strong id="roundNumber">1</strong><small id="roundTotal">/12</small></div>
+        <article class="combatant boss-card">
+          <div class="combatant-info">
+            <div class="name-row"><strong>會考科學魔王</strong><span>BOSS</span></div>
+            <div class="bar hp-bar boss-hp" aria-label="魔王生命值"><span id="bossHpBar"></span></div>
+            <div class="bar-caption"><span>HP</span><output id="bossHpText">144 / 144</output></div>
+          </div>
+          <div class="portrait" aria-hidden="true">🦠</div>
+        </article>
+      </div>
+
+      <div class="arena" id="arena">
+        <div class="arena-player" id="arenaPlayer" aria-hidden="true">🧬</div>
+        <div class="impact-text" id="impactText" aria-live="polite"></div>
+        <div class="arena-boss" id="arenaBoss" aria-hidden="true">🦠</div>
+      </div>
+
+      <section class="question-panel" aria-labelledby="questionMeta">
+        <div class="question-topline">
+          <div id="questionMeta">
+            <span class="subject-chip" id="subjectChip">國一生物</span>
+            <span class="unit-chip" id="unitChip">科學探究</span>
+            <span id="questionNumber">114會考第3題</span>
+            <span id="difficultyChip">基礎</span>
+          </div>
+          <div class="timer" aria-label="本題剩餘時間"><span id="timerText">40</span><small>SEC</small></div>
+        </div>
+        <div class="timer-track" aria-hidden="true"><span id="timerBar"></span></div>
+        <section class="sr-only" id="accessibleQuestion" aria-label="本題完整文字"></section>
+        <div class="question-media" id="questionMedia"></div>
+        <p class="zoom-hint">題圖已完整顯示 · 字太小可點圖放大</p>
+        <div class="answer-grid" id="answerGrid" aria-label="選擇答案"></div>
+        <div class="skill-row">
+          <div class="energy-wrap">
+            <span>大招能量</span>
+            <div class="bar energy-bar"><span id="energyBar"></span></div>
+            <output id="energyText">0%</output>
+          </div>
+          <button class="special-button" id="specialButton" type="button" disabled>⚡ 大招尚未充滿</button>
+        </div>
+      </section>
+
+      <section class="feedback-panel" id="feedbackPanel" hidden aria-live="polite">
+        <div class="feedback-verdict" id="feedbackVerdict"></div>
+        <div>
+          <h2 id="feedbackTitle">答題結果</h2>
+          <p id="feedbackExplanation"></p>
+          <p class="trap" id="feedbackTrap"></p>
+        </div>
+        <button class="primary-button" id="nextButton" type="button">下一回合 ▶</button>
+      </section>
+    </section>
+
+    <section class="result screen" id="resultScreen" hidden aria-labelledby="resultTitle">
+      <div class="result-card">
+        <p class="eyebrow">BATTLE RESULT</p>
+        <div class="result-grade" id="resultGrade">A</div>
+        <h1 id="resultTitle">戰鬥結束</h1>
+        <p id="resultMessage"></p>
+        <div class="result-stats">
+          <div><span>答對</span><strong id="correctStat">0</strong></div>
+          <div><span>正確率</span><strong id="accuracyStat">0%</strong></div>
+          <div><span>最高連擊</span><strong id="comboStat">0</strong></div>
+          <div><span>歷史最佳</span><strong id="bestStat">0%</strong></div>
+        </div>
+        <div class="result-actions">
+          <button class="secondary-button" id="resultWrongButton" type="button">重練錯題</button>
+          <button class="primary-button" id="playAgainButton" type="button">再戰一場</button>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <dialog class="lightbox" id="lightbox" aria-label="放大題目圖片">
+    <p class="lightbox-hint">左右／上下滑動查看大圖</p>
+    <button class="lightbox-close" id="lightboxClose" type="button">關閉 ✕</button>
+    <img id="lightboxImage" alt="放大的會考題目圖片">
+  </dialog>
+
+  <noscript>此遊戲需要JavaScript才能執行。</noscript>
+  <script src="accessibility.js"></script>
+  <script src="questions.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>

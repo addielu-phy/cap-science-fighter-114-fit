@@ -1,0 +1,15 @@
+{
+  "name": "cap-science-fighter-114-fit",
+  "version": "1.0.0",
+  "private": true,
+  "description": "114年會考國一生物與國二理化完整題圖格鬥自學網站",
+  "scripts": {
+    "test": "node --test tests/*.test.js",
+    "test:data": "node --test tests/data.test.js",
+    "test:e2e": "node --test tests/e2e.test.js",
+    "start": "node scripts/serve.js"
+  },
+  "devDependencies": {
+    "playwright-core": "^1.61.1"
+  }
+}
